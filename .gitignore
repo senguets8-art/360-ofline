@@ -1,0 +1,9 @@
+*.iml
+.gradle/
+/local.properties
+/build/
+/app/build/
+/.idea/
+.DS_Store
+# Los archivos del recorrido NO se guardan en el repositorio: se importan de GitHub Releases.
+/app/src/main/assets/tour/

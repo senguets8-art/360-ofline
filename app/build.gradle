@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'mx.navega360.teatro'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'mx.navega360.teatro'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// Sirve HTML, JSON, fotos y audio locales sin permisos de internet.
+dependencies {
+    implementation 'androidx.webkit:webkit:1.14.0'
+}
